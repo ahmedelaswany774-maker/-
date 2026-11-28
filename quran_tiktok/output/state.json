@@ -1768,7 +1768,9 @@
     "73:4",
     "73:5",
     "73:6",
-    "73:7"
+    "73:7",
+    "17:105",
+    "17:111"
   ],
   "generated": [
     {
@@ -6125,6 +6127,15 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/073_003_Al-Muzzammil.mp4",
       "created_at": 1795869855
+    },
+    {
+      "ayah_key": "17:105",
+      "ayah_keys": [
+        "17:105",
+        "17:111"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/017_105_Al-Israa.mp4",
+      "created_at": 1795904675
     }
   ]
 }
