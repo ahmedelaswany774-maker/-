@@ -1770,7 +1770,12 @@
     "73:6",
     "73:7",
     "17:105",
-    "17:111"
+    "17:111",
+    "38:80",
+    "38:88",
+    "39:1",
+    "39:2",
+    "39:3"
   ],
   "generated": [
     {
@@ -6136,6 +6141,18 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/017_105_Al-Israa.mp4",
       "created_at": 1795904675
+    },
+    {
+      "ayah_key": "38:80",
+      "ayah_keys": [
+        "38:80",
+        "38:88",
+        "39:1",
+        "39:2",
+        "39:3"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/038_080_Saad.mp4",
+      "created_at": 1795931526
     }
   ]
 }
