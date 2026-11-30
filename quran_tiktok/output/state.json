@@ -1778,7 +1778,12 @@
     "39:3",
     "2:110",
     "2:111",
-    "2:112"
+    "2:112",
+    "4:67",
+    "4:68",
+    "4:69",
+    "4:70",
+    "4:75"
   ],
   "generated": [
     {
@@ -6166,6 +6171,18 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/002_110_Al-Baqara.mp4",
       "created_at": 1795970726
+    },
+    {
+      "ayah_key": "4:67",
+      "ayah_keys": [
+        "4:67",
+        "4:68",
+        "4:69",
+        "4:70",
+        "4:75"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/004_067_An-Nisaa.mp4",
+      "created_at": 1796003357
     }
   ]
 }
