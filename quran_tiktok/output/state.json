@@ -1783,7 +1783,12 @@
     "4:68",
     "4:69",
     "4:70",
-    "4:75"
+    "4:75",
+    "18:67",
+    "18:74",
+    "18:75",
+    "18:76",
+    "18:77"
   ],
   "generated": [
     {
@@ -6183,6 +6188,18 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/004_067_An-Nisaa.mp4",
       "created_at": 1796003357
+    },
+    {
+      "ayah_key": "18:67",
+      "ayah_keys": [
+        "18:67",
+        "18:74",
+        "18:75",
+        "18:76",
+        "18:77"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/018_067_Al-Kahf.mp4",
+      "created_at": 1796050618
     }
   ]
 }
