@@ -1790,7 +1790,11 @@
     "18:76",
     "18:77",
     "5:47",
-    "5:48"
+    "5:48",
+    "45:19",
+    "45:20",
+    "45:21",
+    "45:22"
   ],
   "generated": [
     {
@@ -6211,6 +6215,17 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/005_047_Al-Maaida.mp4",
       "created_at": 1796106540
+    },
+    {
+      "ayah_key": "45:19",
+      "ayah_keys": [
+        "45:19",
+        "45:20",
+        "45:21",
+        "45:22"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/045_019_Al-Jaathiya.mp4",
+      "created_at": 1796189179
     }
   ]
 }
