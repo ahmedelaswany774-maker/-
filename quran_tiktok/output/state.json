@@ -1813,7 +1813,10 @@
     "26:65",
     "26:66",
     "26:67",
-    "26:68"
+    "26:68",
+    "28:41",
+    "28:42",
+    "28:46"
   ],
   "generated": [
     {
@@ -6292,6 +6295,16 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/026_063_Ash-Shu_araa.mp4",
       "created_at": 1796436990
+    },
+    {
+      "ayah_key": "28:41",
+      "ayah_keys": [
+        "28:41",
+        "28:42",
+        "28:46"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/028_041_Al-Qasas.mp4",
+      "created_at": 1796475501
     }
   ]
 }
