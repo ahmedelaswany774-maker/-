@@ -1807,7 +1807,13 @@
     "75:18",
     "75:19",
     "75:20",
-    "75:21"
+    "75:21",
+    "26:63",
+    "26:64",
+    "26:65",
+    "26:66",
+    "26:67",
+    "26:68"
   ],
   "generated": [
     {
@@ -6273,6 +6279,19 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/075_016_Al-Qiyaama.mp4",
       "created_at": 1796402427
+    },
+    {
+      "ayah_key": "26:63",
+      "ayah_keys": [
+        "26:63",
+        "26:64",
+        "26:65",
+        "26:66",
+        "26:67",
+        "26:68"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/026_063_Ash-Shu_araa.mp4",
+      "created_at": 1796436990
     }
   ]
 }
