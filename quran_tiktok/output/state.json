@@ -1816,7 +1816,11 @@
     "26:68",
     "28:41",
     "28:42",
-    "28:46"
+    "28:46",
+    "48:22",
+    "48:23",
+    "48:24",
+    "48:25"
   ],
   "generated": [
     {
@@ -6305,6 +6309,17 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/028_041_Al-Qasas.mp4",
       "created_at": 1796475501
+    },
+    {
+      "ayah_key": "48:22",
+      "ayah_keys": [
+        "48:22",
+        "48:23",
+        "48:24",
+        "48:25"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/048_022_Al-Fath.mp4",
+      "created_at": 1796510210
     }
   ]
 }
