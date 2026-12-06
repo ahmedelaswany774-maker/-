@@ -1820,7 +1820,10 @@
     "48:22",
     "48:23",
     "48:24",
-    "48:25"
+    "48:25",
+    "18:22",
+    "18:23",
+    "18:24"
   ],
   "generated": [
     {
@@ -6320,6 +6323,16 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/048_022_Al-Fath.mp4",
       "created_at": 1796510210
+    },
+    {
+      "ayah_key": "18:22",
+      "ayah_keys": [
+        "18:22",
+        "18:23",
+        "18:24"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/018_022_Al-Kahf.mp4",
+      "created_at": 1796536853
     }
   ]
 }
