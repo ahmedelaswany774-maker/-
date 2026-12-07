@@ -1829,7 +1829,8 @@
     "9:46",
     "59:4",
     "59:8",
-    "59:9"
+    "59:9",
+    "24:43"
   ],
   "generated": [
     {
@@ -6359,6 +6360,14 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/059_004_Al-Hashr.mp4",
       "created_at": 1796607941
+    },
+    {
+      "ayah_key": "24:43",
+      "ayah_keys": [
+        "24:43"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/024_043_An-Noor.mp4",
+      "created_at": 1796654644
     }
   ]
 }
