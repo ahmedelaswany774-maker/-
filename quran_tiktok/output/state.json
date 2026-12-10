@@ -1852,7 +1852,11 @@
     "19:6",
     "19:7",
     "19:8",
-    "19:9"
+    "19:9",
+    "67:5",
+    "67:6",
+    "67:7",
+    "67:8"
   ],
   "generated": [
     {
@@ -6440,6 +6444,17 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/019_005_Maryam.mp4",
       "created_at": 1796869801
+    },
+    {
+      "ayah_key": "67:5",
+      "ayah_keys": [
+        "67:5",
+        "67:6",
+        "67:7",
+        "67:8"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/067_005_Al-Mulk.mp4",
+      "created_at": 1796930205
     }
   ]
 }
