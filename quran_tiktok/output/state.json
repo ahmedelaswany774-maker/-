@@ -1862,7 +1862,10 @@
     "38:12",
     "38:13",
     "38:14",
-    "38:15"
+    "38:15",
+    "24:52",
+    "24:53",
+    "24:54"
   ],
   "generated": [
     {
@@ -6474,6 +6477,16 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/038_010_Saad.mp4",
       "created_at": 1796983187
+    },
+    {
+      "ayah_key": "24:52",
+      "ayah_keys": [
+        "24:52",
+        "24:53",
+        "24:54"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/024_052_An-Noor.mp4",
+      "created_at": 1797052418
     }
   ]
 }
