@@ -1867,7 +1867,10 @@
     "24:53",
     "24:54",
     "9:12",
-    "9:13"
+    "9:13",
+    "66:2",
+    "66:3",
+    "66:6"
   ],
   "generated": [
     {
@@ -6498,6 +6501,16 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/009_012_At-Tawba.mp4",
       "created_at": 1797119026
+    },
+    {
+      "ayah_key": "66:2",
+      "ayah_keys": [
+        "66:2",
+        "66:3",
+        "66:6"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/066_002_At-Tahrim.mp4",
+      "created_at": 1797162880
     }
   ]
 }
