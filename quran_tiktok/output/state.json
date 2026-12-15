@@ -1879,7 +1879,13 @@
     "67:22",
     "67:23",
     "67:24",
-    "67:25"
+    "67:25",
+    "44:2",
+    "44:3",
+    "44:4",
+    "44:5",
+    "44:6",
+    "44:7"
   ],
   "generated": [
     {
@@ -6543,6 +6549,19 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/067_021_Al-Mulk.mp4",
       "created_at": 1797280106
+    },
+    {
+      "ayah_key": "44:2",
+      "ayah_keys": [
+        "44:2",
+        "44:3",
+        "44:4",
+        "44:5",
+        "44:6",
+        "44:7"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/044_002_Ad-Dukhaan.mp4",
+      "created_at": 1797359597
     }
   ]
 }
