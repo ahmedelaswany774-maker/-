@@ -1889,7 +1889,11 @@
     "39:35",
     "39:36",
     "39:37",
-    "39:38"
+    "39:38",
+    "69:44",
+    "69:45",
+    "69:46",
+    "69:47"
   ],
   "generated": [
     {
@@ -6577,6 +6581,17 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/039_035_Az-Zumar.mp4",
       "created_at": 1797412079
+    },
+    {
+      "ayah_key": "69:44",
+      "ayah_keys": [
+        "69:44",
+        "69:45",
+        "69:46",
+        "69:47"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/069_044_Al-Haaqqa.mp4",
+      "created_at": 1797454185
     }
   ]
 }
