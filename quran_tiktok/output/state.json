@@ -1893,7 +1893,9 @@
     "69:44",
     "69:45",
     "69:46",
-    "69:47"
+    "69:47",
+    "26:158",
+    "26:159"
   ],
   "generated": [
     {
@@ -6592,6 +6594,15 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/069_044_Al-Haaqqa.mp4",
       "created_at": 1797454185
+    },
+    {
+      "ayah_key": "26:158",
+      "ayah_keys": [
+        "26:158",
+        "26:159"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/026_158_Ash-Shu_araa.mp4",
+      "created_at": 1797482950
     }
   ]
 }
