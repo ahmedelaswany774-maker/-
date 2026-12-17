@@ -1900,7 +1900,9 @@
     "21:26",
     "21:27",
     "21:28",
-    "21:29"
+    "21:29",
+    "7:37",
+    "7:38"
   ],
   "generated": [
     {
@@ -6620,6 +6622,15 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/021_025_Al-Anbiyaa.mp4",
       "created_at": 1797519231
+    },
+    {
+      "ayah_key": "7:37",
+      "ayah_keys": [
+        "7:37",
+        "7:38"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/007_037_Al-A_raaf.mp4",
+      "created_at": 1797538780
     }
   ]
 }
