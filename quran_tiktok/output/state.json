@@ -1910,7 +1910,11 @@
     "72:9",
     "72:10",
     "72:11",
-    "72:12"
+    "72:12",
+    "2:137",
+    "2:138",
+    "2:139",
+    "2:140"
   ],
   "generated": [
     {
@@ -6661,6 +6665,17 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/072_008_Al-Jinn.mp4",
       "created_at": 1797604996
+    },
+    {
+      "ayah_key": "2:137",
+      "ayah_keys": [
+        "2:137",
+        "2:138",
+        "2:139",
+        "2:140"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/002_137_Al-Baqara.mp4",
+      "created_at": 1797625235
     }
   ]
 }
