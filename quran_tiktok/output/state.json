@@ -1905,7 +1905,12 @@
     "7:38",
     "41:35",
     "41:36",
-    "41:37"
+    "41:37",
+    "72:8",
+    "72:9",
+    "72:10",
+    "72:11",
+    "72:12"
   ],
   "generated": [
     {
@@ -6644,6 +6649,18 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/041_035_Fussilat.mp4",
       "created_at": 1797566877
+    },
+    {
+      "ayah_key": "72:8",
+      "ayah_keys": [
+        "72:8",
+        "72:9",
+        "72:10",
+        "72:11",
+        "72:12"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/072_008_Al-Jinn.mp4",
+      "created_at": 1797604996
     }
   ]
 }
