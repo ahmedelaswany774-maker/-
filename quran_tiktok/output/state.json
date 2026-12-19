@@ -1914,7 +1914,10 @@
     "2:137",
     "2:138",
     "2:139",
-    "2:140"
+    "2:140",
+    "28:59",
+    "28:60",
+    "28:61"
   ],
   "generated": [
     {
@@ -6676,6 +6679,16 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/002_137_Al-Baqara.mp4",
       "created_at": 1797625235
+    },
+    {
+      "ayah_key": "28:59",
+      "ayah_keys": [
+        "28:59",
+        "28:60",
+        "28:61"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/028_059_Al-Qasas.mp4",
+      "created_at": 1797652908
     }
   ]
 }
