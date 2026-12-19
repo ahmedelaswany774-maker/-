@@ -1925,7 +1925,10 @@
     "18:8",
     "18:9",
     "18:15",
-    "18:16"
+    "18:16",
+    "65:7",
+    "65:8",
+    "65:9"
   ],
   "generated": [
     {
@@ -6719,6 +6722,16 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/018_007_Al-Kahf.mp4",
       "created_at": 1797708761
+    },
+    {
+      "ayah_key": "65:7",
+      "ayah_keys": [
+        "65:7",
+        "65:8",
+        "65:9"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/065_007_At-Talaaq.mp4",
+      "created_at": 1797720506
     }
   ]
 }
