@@ -1939,7 +1939,9 @@
     "6:104",
     "19:56",
     "19:57",
-    "19:58"
+    "19:58",
+    "40:28",
+    "40:29"
   ],
   "generated": [
     {
@@ -6775,6 +6777,15 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/019_056_Maryam.mp4",
       "created_at": 1797785705
+    },
+    {
+      "ayah_key": "40:28",
+      "ayah_keys": [
+        "40:28",
+        "40:29"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/040_028_Ghafir.mp4",
+      "created_at": 1797807961
     }
   ]
 }
