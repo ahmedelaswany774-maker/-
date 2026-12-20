@@ -1928,7 +1928,11 @@
     "18:16",
     "65:7",
     "65:8",
-    "65:9"
+    "65:9",
+    "22:10",
+    "22:11",
+    "22:12",
+    "22:13"
   ],
   "generated": [
     {
@@ -6732,6 +6736,17 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/065_007_At-Talaaq.mp4",
       "created_at": 1797720506
+    },
+    {
+      "ayah_key": "22:10",
+      "ayah_keys": [
+        "22:10",
+        "22:11",
+        "22:12",
+        "22:13"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/022_010_Al-Hajj.mp4",
+      "created_at": 1797738645
     }
   ]
 }
