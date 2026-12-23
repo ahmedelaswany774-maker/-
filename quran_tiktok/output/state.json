@@ -1970,7 +1970,13 @@
     "42:52",
     "9:78",
     "9:79",
-    "9:80"
+    "9:80",
+    "72:16",
+    "72:17",
+    "72:18",
+    "72:19",
+    "72:20",
+    "72:26"
   ],
   "generated": [
     {
@@ -6900,6 +6906,19 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/009_078_At-Tawba.mp4",
       "created_at": 1798051403
+    },
+    {
+      "ayah_key": "72:16",
+      "ayah_keys": [
+        "72:16",
+        "72:17",
+        "72:18",
+        "72:19",
+        "72:20",
+        "72:26"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/072_016_Al-Jinn.mp4",
+      "created_at": 1798070287
     }
   ]
 }
