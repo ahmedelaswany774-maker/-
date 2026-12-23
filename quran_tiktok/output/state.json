@@ -1964,7 +1964,10 @@
     "12:92",
     "12:97",
     "12:98",
-    "12:99"
+    "12:99",
+    "42:50",
+    "42:51",
+    "42:52"
   ],
   "generated": [
     {
@@ -6874,6 +6877,16 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/012_092_Yusuf.mp4",
       "created_at": 1797984690
+    },
+    {
+      "ayah_key": "42:50",
+      "ayah_keys": [
+        "42:50",
+        "42:51",
+        "42:52"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/042_050_Ash-Shura.mp4",
+      "created_at": 1798024361
     }
   ]
 }
