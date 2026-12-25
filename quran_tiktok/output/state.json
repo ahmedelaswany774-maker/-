@@ -1988,7 +1988,10 @@
     "16:7",
     "16:8",
     "25:31",
-    "25:37"
+    "25:37",
+    "29:25",
+    "29:26",
+    "29:27"
   ],
   "generated": [
     {
@@ -6971,6 +6974,16 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/025_031_Al-Furqaan.mp4",
       "created_at": 1798174217
+    },
+    {
+      "ayah_key": "29:25",
+      "ayah_keys": [
+        "29:25",
+        "29:26",
+        "29:27"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/029_025_Al-Ankaboot.mp4",
+      "created_at": 1798212613
     }
   ]
 }
