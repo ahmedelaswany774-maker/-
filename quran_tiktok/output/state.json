@@ -2011,7 +2011,10 @@
     "14:39",
     "14:40",
     "14:41",
-    "14:42"
+    "14:42",
+    "60:7",
+    "60:8",
+    "60:9"
   ],
   "generated": [
     {
@@ -7059,6 +7062,16 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/014_039_Ibrahim.mp4",
       "created_at": 1798327717
+    },
+    {
+      "ayah_key": "60:7",
+      "ayah_keys": [
+        "60:7",
+        "60:8",
+        "60:9"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/060_007_Al-Mumtahana.mp4",
+      "created_at": 1798346054
     }
   ]
 }
