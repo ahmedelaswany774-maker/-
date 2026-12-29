@@ -2035,7 +2035,9 @@
     "43:43",
     "43:44",
     "43:45",
-    "43:46"
+    "43:46",
+    "11:7",
+    "11:8"
   ],
   "generated": [
     {
@@ -7156,6 +7158,15 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/043_042_Az-Zukhruf.mp4",
       "created_at": 1798545719
+    },
+    {
+      "ayah_key": "11:7",
+      "ayah_keys": [
+        "11:7",
+        "11:8"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/011_007_Hud.mp4",
+      "created_at": 1798581699
     }
   ]
 }
