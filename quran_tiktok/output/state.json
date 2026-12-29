@@ -2027,7 +2027,10 @@
     "10:60",
     "53:30",
     "53:31",
-    "53:32"
+    "53:32",
+    "65:4",
+    "65:5",
+    "65:6"
   ],
   "generated": [
     {
@@ -7126,6 +7129,16 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/053_030_An-Najm.mp4",
       "created_at": 1798483072
+    },
+    {
+      "ayah_key": "65:4",
+      "ayah_keys": [
+        "65:4",
+        "65:5",
+        "65:6"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/065_004_At-Talaaq.mp4",
+      "created_at": 1798512417
     }
   ]
 }
