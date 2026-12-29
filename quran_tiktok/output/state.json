@@ -2030,7 +2030,12 @@
     "53:32",
     "65:4",
     "65:5",
-    "65:6"
+    "65:6",
+    "43:42",
+    "43:43",
+    "43:44",
+    "43:45",
+    "43:46"
   ],
   "generated": [
     {
@@ -7139,6 +7144,18 @@
       ],
       "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/065_004_At-Talaaq.mp4",
       "created_at": 1798512417
+    },
+    {
+      "ayah_key": "43:42",
+      "ayah_keys": [
+        "43:42",
+        "43:43",
+        "43:44",
+        "43:45",
+        "43:46"
+      ],
+      "file": "/home/runner/work/-/-/quran_tiktok/output/ready_to_post/043_042_Az-Zukhruf.mp4",
+      "created_at": 1798545719
     }
   ]
 }
